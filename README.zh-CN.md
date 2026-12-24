@@ -13,11 +13,15 @@
 
 ## 预览
 
-预览从中文 PowerPoint 导出。图像与项目情景均为示例，封面青铜器特写由 AI 生成。
+预览从中文 PowerPoint 导出。图像与项目情景均为示例，封面青铜器特写由 AI 生成。 这里展示 12 页模板中的 6 种版式。点击图片可放大。
 
-| 01 · 封面 | 02 · 价值与证据 | 03 · 影响评估 |
+| 01 · 封面 | 02 · 价值与证据 | 03 · 展示利用总览 |
 | --- | --- | --- |
-| [![含汇报单位、汇报人和日期的封面](examples/zh-cover.jpg)](examples/zh-cover.jpg) | [![价值判断、承载要素与核验资料三栏](examples/zh-evidence.jpg)](examples/zh-evidence.jpg) | [![含拟议活动、影响路径及减缓措施的表格](examples/zh-impact.jpg)](examples/zh-impact.jpg) |
+| [![封面](examples/zh-cover.jpg)](examples/zh-cover.jpg) | [![价值与证据](examples/zh-evidence.jpg)](examples/zh-evidence.jpg) | [![展示利用总览](examples/zh-overview.jpg)](examples/zh-overview.jpg) |
+
+| 04 · 常设展示 | 05 · 影响评估 | 06 · 实施路径 |
+| --- | --- | --- |
+| [![常设展示](examples/zh-permanent-displays.jpg)](examples/zh-permanent-displays.jpg) | [![影响评估](examples/zh-impact.jpg)](examples/zh-impact.jpg) | [![实施路径](examples/zh-implementation.jpg)](examples/zh-implementation.jpg) |
 
 ## 适用场景
 

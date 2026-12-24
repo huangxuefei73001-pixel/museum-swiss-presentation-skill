@@ -13,11 +13,15 @@ Use it to present project scope, heritage significance, exhibition plans, and re
 
 ## Showcase
 
-These previews come from the English PowerPoint. The imagery and project scenarios are illustrative. The bronze cover detail is AI-generated.
+These previews come from the English PowerPoint. The imagery and project scenarios are illustrative. The bronze cover detail is AI-generated. Six layouts from the 12-slide template. Select any image to enlarge it.
 
-| 01 · Cover | 02 · Values and evidence | 03 · Impact assessment |
+| 01 · Cover | 02 · Values and evidence | 03 · Exhibition overview |
 | --- | --- | --- |
-| [![Cover with title, bronze detail and presenter information](examples/en-cover.jpg)](examples/en-cover.jpg) | [![Heritage values linked to attributes and evidence](examples/en-evidence.jpg)](examples/en-evidence.jpg) | [![Impact assessment table with activities and mitigation measures](examples/en-impact.jpg)](examples/en-impact.jpg) |
+| [![Cover](examples/en-cover.jpg)](examples/en-cover.jpg) | [![Values and evidence](examples/en-evidence.jpg)](examples/en-evidence.jpg) | [![Exhibition overview](examples/en-overview.jpg)](examples/en-overview.jpg) |
+
+| 04 · Permanent displays | 05 · Impact assessment | 06 · Implementation |
+| --- | --- | --- |
+| [![Permanent displays](examples/en-permanent-displays.jpg)](examples/en-permanent-displays.jpg) | [![Impact assessment](examples/en-impact.jpg)](examples/en-impact.jpg) | [![Implementation](examples/en-implementation.jpg)](examples/en-implementation.jpg) |
 
 ## What it is for
 
